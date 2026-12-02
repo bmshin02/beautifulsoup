@@ -16,9 +16,6 @@ else:
 
 soup = BeautifulSoup(markup, parser_name)
 
-# Milestone 1 used soup.find_all(True), which builds a list of every tag
-# first. Here the soup hands out one node at a time, and only the tags
-# are printed (strings, comments, etc. are skipped).
 for node in soup:
     if isinstance(node, Tag):
         print(node)

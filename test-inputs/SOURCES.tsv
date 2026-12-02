@@ -1,0 +1,12 @@
+filename	url
+example.html	https://example.com/
+python-index.html	https://docs.python.org/3/tutorial/index.html
+python-controlflow.html	https://docs.python.org/3/tutorial/controlflow.html
+python-argparse.html	https://docs.python.org/3/library/argparse.html
+xml-specification.html	https://www.w3.org/TR/xml/
+pride-and-prejudice.html	https://www.gutenberg.org/files/1342/1342-h/1342-h.htm
+war-and-peace.html	https://www.gutenberg.org/files/2600/2600-h/2600-h.htm
+note.xml	https://www.w3schools.com/xml/note.xml
+plant-catalog.xml	https://www.w3schools.com/xml/plant_catalog.xml
+cd-catalog.xml	https://www.w3schools.com/xml/cd_catalog.xml
+enwiki-part1.xml	https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream1.xml-p1p41242.bz2

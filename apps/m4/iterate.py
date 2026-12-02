@@ -16,9 +16,6 @@ else:
 
 soup = BeautifulSoup(markup, parser_name)
 
-# The example from the assignment: the soup itself is iterable.
-# print(node) on a Tag would print its whole subtree, so each node is
-# shown on one line as its type plus its name (Tags) or text (strings).
 count = 0
 for node in soup:
     count += 1

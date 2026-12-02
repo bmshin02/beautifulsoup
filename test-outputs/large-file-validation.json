@@ -1,0 +1,12 @@
+{
+  "test-inputs/enwiki-part1.xml": {
+    "pages": 27352,
+    "last_title": "Horn",
+    "well_formed": true
+  },
+  "test-outputs/enwiki-part1-pretty.xml": {
+    "pages": 27352,
+    "last_title": "\n   Horn\n  ",
+    "well_formed": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "Milestone-1/task1.py",
+    "test-inputs/enwiki-part1.xml",
+    "--output",
+    "test-outputs/enwiki-part1-pretty.xml"
+  ],
+  "input_bytes": 1133845185,
+  "elapsed_seconds": 34.01,
+  "status": "completed",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "",
+  "output_bytes": 1121238701
+}
